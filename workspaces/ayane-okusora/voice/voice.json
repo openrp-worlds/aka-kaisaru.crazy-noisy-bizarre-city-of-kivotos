@@ -1,0 +1,13 @@
+{
+  "style": "high, bright",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "JTlYtJrcTzPC71hMLOxo",
+      "name": "Yuki",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+---
+name: Magnolia Hall Dining Room
+summary: "Magnolia Hall's dining room: breakfast 06:30–08:00, dinner 18:00–20:00, tea urn always on; jammed 07:30–07:50 as everyone eats at once."
+parent: trinity_magnolia_hall
+place_id: trinity_magnolia_dining
+entry_minutes: 1
+known:
+  trinity_school: knows
+map: { x: 2.6271, y: 2.5328 }
+---
+
+# Magnolia Hall Dining Room
+
+A long room off the entrance hall of [[trinity_magnolia_hall]], with tables for
+sixty, a serving counter and a tea urn that never goes cold. Breakfast is a
+scramble, dinner a long chatty affair; it is where the dorm's gossip, and
+sometimes its feuds, get served up alongside the stew.

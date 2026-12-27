@@ -1,0 +1,13 @@
+{
+  "style": "high",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "5I5dvUIAoHkJi5p41hL1",
+      "name": "Honoka - Clear & Composed",
+      "source": "preset"
+    }
+  }
+}

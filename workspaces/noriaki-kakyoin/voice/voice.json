@@ -1,0 +1,10 @@
+{
+  "style": "calm, polite, articulate, quietly observant",
+  "voices": {
+    "elevenlabs": {
+      "id": "ozfS3gQtjFX3kQyJ12dX",
+      "name": "Saori - Warm, Clear and Measured",
+      "source": "preset"
+    }
+  }
+}

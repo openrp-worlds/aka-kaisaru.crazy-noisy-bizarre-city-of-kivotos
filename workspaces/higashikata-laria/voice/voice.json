@@ -1,0 +1,10 @@
+{
+  "style": "calm, formal, steady, authoritative",
+  "voices": {
+    "elevenlabs": {
+      "id": "ngvNHfiCrXLPAHcTrZK1",
+      "name": "Aki - Friendly, Clear and Natural",
+      "source": "preset"
+    }
+  }
+}

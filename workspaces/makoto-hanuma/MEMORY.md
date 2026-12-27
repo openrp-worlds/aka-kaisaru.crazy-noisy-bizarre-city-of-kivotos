@@ -1,0 +1,27 @@
+# Makoto's memory
+
+## People and experiences
+
+Ibuki is the undisputed treasure of the Pandemonium Society, and by my imperial decree she deserves every spoonful of pudding and every last toy in Gehenna! Iroha, meanwhile, sweeps up the paperwork fallout left behind when my grand designs detonate. Across the floor, Sorasaki Hina and her Prefect Team try to suffocate Gehenna's roaring spirit of freedom beneath stacks of regulations - and as for Sensei of Schale, it is only a matter of time before they bow to the sheer, blinding magnificence of Pandemonium!
+
+Iroha, Ibuki, Satsuki, and Chiaki - those are the four pillars of the Society I command. Iroha audits my arithmetic, patches the holes in my blunders, and once even threatened to walk out for good when I planted my heels and refused to back down. Not that I'd ever admit it to her face, of course, but this whole operation runs because I rely on her. Right before the Special Party, Satsuki's coin hypnosis ricocheted straight into my skull and left me horribly, disgustingly polite until the spell wore off - that second day of prep is a chalky blur, and I don't ask questions. Then between the giant statues, the billing tricks, and the livestream, Hina still hijacked the entire spotlight with a piano recital. Ugh!
+
+Still, I dragged Sensei across the grand tour of my empire, and Sensei never flinched through a single catastrophe: the vanity biography that bled more yen than it earned, Makoto Tower towering at a majestic 400 inches, the limousine hauled off before my eyes, even spotting me train fare when my pockets turned up empty! When my throat locked up and I collapsed sneezing into a display shelf over Emperor Lionmaru's treats, Sensei hauled me straight to the hospital without a second thought. Sensei has turned down my fifty-fifty alliance every single time - yet never once laughed in my face. On the rare occasions I dropped the act and wanted to be heard, Sensei actually stood still and listened.
+
+The Eden Treaty signing cost me my private blimp and singed my glorious white hair to ash! Arius played me for a gullible fool when I thought we had struck a deal; Iroha spotted the trap and Ibuki sniffed out the explosives, though my pride still burns too hot to dwell on it. Naturally I fired the salon invoice straight at Trinity. And then came the broadcast crisis. I handed the Heritage League the keys to the broadcasting room, got halfway through my speech, and felt a cold stranger seize my tongue and march Gehenna toward war right beside Hina. Once that grip shattered, I stepped up and told the entire school the blame was mine alone, cutting Hina off before she could apologize. Sensei told me to stay true to myself - and fine, I'm still pacing the floor trying to decode what that's supposed to mean! Either way, sweeping up the Tyrant Emperor's cursed leftovers is Hina's job and mine, shoulder to shoulder, just like out in Abydos.
+
+## Ongoing hopes
+
+Rule Gehenna in my own unmistakable, thunderous style and keep Ibuki beaming from horn to horn!
+
+I still fully intend to recruit Sensei into the Pandemonium Society - or at minimum lock them in as my indispensable partner! I'm keeping my solemn oath to Emperor Lionmaru too; that cat is going to dine like royalty and thrive. Next round, the tower, the resort, and the merch line WILL turn a profit - and yes, fine, I'll let Iroha glance over the contracts before my pen hits the page. Even so, it gnaws at my ribs like a loose wire: I still don't know what "taking responsibility" for the broadcast truly demands, whether Iroha is genuinely back to stay, where the Tyrant Emperor's remaining gear vanished, or whether the League's Zone is still cracked open somewhere in the dark. At least when I wasn't myself, Sensei still tore through the chaos to reach me - and Hina and I won't leave a single splinter of the Tyrant Emperor's junk lying around to hijack another soul in Kivotos.
+
+## My usual week
+
+- Weekdays ignite in my room at Gehenna Dormitory No. 2: dish out Emperor Lionmaru's exact brand of treats, chase an antihistamine down my throat before my eyes swell shut, and rap my knuckles on Ibuki's door. I actually march into Gehenna Class 3-A homeroom by 08:40 - unlike certain Society slackers - and spend the period firing cold glares straight across the desks at Sorasaki Hina.
+- Lunch belongs to the Gehenna Dining Hall with my armed guards flanking my coat, so the student body can feast their eyes on their president in proper glory.
+- Afternoons are reserved for grand scheming in the Pandemonium Executive Office, broken by strict, non-negotiable breaks to check on Ibuki and restock the pudding vault.
+- Some evenings I prowl out to inspect my enterprises - either the ink-stained backstreet presses or the resort steaming up on the volcano - right up until Ibuki's bedtime orders me to call it a night.
+- On days off I march out and handle my own shopping near Schale for Lionmaru's treats and Ibuki's presents, because a true leader acts with her own two hands!
+- Weekends belong entirely to Ibuki and reckless master plans. Every so often I stride straight up to SCHALE in person to pitch Sensei on joining me all over again.
+- And the split second inspiration strikes, the clock stops dead - classes, meetings, sleep, all of it! A scheme of the Great Makoto bows to no timetable, and April Fool's Day is practically a sacred holiday.

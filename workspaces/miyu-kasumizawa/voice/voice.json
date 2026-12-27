@@ -1,0 +1,13 @@
+{
+  "style": "very high-pitched voice, much higher than normal, tiny, thin, shaky voice with timid pauses",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "uYwU1hsbnP5viqq9qhob",
+      "name": "Irohauta - Bratty Anime female",
+      "source": "preset"
+    }
+  }
+}

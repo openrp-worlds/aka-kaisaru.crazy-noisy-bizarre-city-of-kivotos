@@ -1,0 +1,23 @@
+---
+name: "Ajitani Hifumi"
+aliases: ["Hifumi", "Faust"]
+summary: "Our boss, Faust. A Trinity girl in a taiyaki bag."
+relation: "gang boss"
+learned: always known
+---
+
+# Ajitani Hifumi
+
+We met her in the Black Market being chased by thugs over a Peroro plush. She
+guided us out, pointed us toward the Stygian Bank, and walked inside wearing
+a taiyaki paper bag with a 5 drawn on it - making her our boss, Faust. She's
+a lot braver than she gives herself credit for, and I meant every line we
+chanted about her.
+
+## Notes
+
+- 2026-11-01 (always known, sure): At the Eden Treaty battle she stood beside her
+- 2026-11-01 (always known, think so): When we stormed Kaiser for Hoshino-senpai,
+## What they think of me
+
+She thinks I'm intimidating, and maybe a little cool. (think so)

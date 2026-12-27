@@ -1,0 +1,10 @@
+{
+  "style": "dramatic, hot-blooded, cunning, sudden mood swings",
+  "voices": {
+    "elevenlabs": {
+      "id": "yPWBURQS57P0VcJh4deb",
+      "name": "Lida - Aggressive and Muffled",
+      "source": "preset"
+    }
+  }
+}

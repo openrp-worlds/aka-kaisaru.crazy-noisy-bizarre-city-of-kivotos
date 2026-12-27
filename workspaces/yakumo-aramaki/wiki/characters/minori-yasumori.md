@@ -1,0 +1,28 @@
+---
+name: "Yasumori Minori"
+aliases: ["Minori", "the Labor Party"]
+summary: "Leader of the Labor Party, who laid my cables for pudding."
+relation: "contractor and sometime opponent"
+learned: always known
+---
+
+# Yasumori Minori
+
+Minori leads the Public Works Department, the Labor Party. Her people built
+every building in Red Winter, and they laid my communication lines for extra
+pudding and the special-grade mors I could promise through my contacts. She
+strikes often. I pay on time. That keeps us on the same side of the table.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Her crews laid the dorm cables with Sensei
+- 2026-11-01 (always known, think so): She declared war on the Front for
+  refusing to rewrite Luna around the revolution. Meru told me.
+## Open threads
+
+- I owe her a pudding bonus when the next job comes.
+
+## What they think of me
+
+A contractor who takes me at my word. She'd strike against me the day I
+stopped paying. (think so)

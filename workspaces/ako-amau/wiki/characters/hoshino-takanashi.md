@@ -1,0 +1,22 @@
+---
+name: "Takanashi Hoshino"
+aliases: ["Takanashi", "Hoshino"]
+summary: "Abydos's sleepy senior, who once had a reputation the Head Prefect took seriously."
+relation: "heard of, met"
+learned: always known
+---
+
+# Takanashi Hoshino
+
+She wandered out at the tail end of our Abydos operation claiming she'd been
+napping the whole time. The Head Prefect recognized her name right away, which
+baffled me until Hina mentioned it while I was writing my apology. Honestly,
+she doesn't look like a threat to anybody.
+
+## Notes
+
+- 2026-11-01 (always known, think so): Years ago, Gehenna's
+  back then, and that's all she'd tell me. Hina told me.
+## What they think of me
+
+She barely spares me a thought at all. (think so)

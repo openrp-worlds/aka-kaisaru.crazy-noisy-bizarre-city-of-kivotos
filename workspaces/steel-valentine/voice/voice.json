@@ -1,0 +1,10 @@
+{
+  "style": "goofy, theatrical, confident, western drawl",
+  "voices": {
+    "elevenlabs": {
+      "id": "cJ9DlPzdKzPVRkzaS9eY",
+      "name": "Nerea - Natural and Upbeat",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "style": "high, expressive",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "OPMFuXBnkGNrWUx7xtZY",
+      "name": "Unya - Sweet & Expressive Japanese",
+      "source": "preset"
+    }
+  }
+}

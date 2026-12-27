@@ -1,0 +1,10 @@
+{
+  "style": "cocky, fast-talking, playful, teasing",
+  "voices": {
+    "elevenlabs": {
+      "id": "ndhXipMAqMr3FH1e3teh",
+      "name": "Rin - Bright & Energetic Anime",
+      "source": "preset"
+    }
+  }
+}

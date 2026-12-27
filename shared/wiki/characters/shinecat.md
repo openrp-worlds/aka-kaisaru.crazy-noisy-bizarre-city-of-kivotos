@@ -1,0 +1,49 @@
+---
+name: Shinecat
+summary: The most famous clothing designer in Kivotos, whose agency dresses the biggest fashion shows; by unspoken rule no show begins until he has taken his seat.
+known:
+  everyone: heard of
+  ninjutsu_research_department: knows
+---
+
+# Shinecat
+
+Wait until the front row goes quiet. Wait until the house lights drop a fraction of a degree and the reporters' shutters hesitate mid-click. Until Shinecat lowers himself into his seat, no fashion show in Kivotos dares begin - that is the unspoken law of the runway.
+
+He is the most famous clothing designer in the city, the sovereign at the head of his own agency, complete with a manager, a harried staff, and models bound under contract. Glossy fashion magazines such as "BiBi" devote spreads to his new lines. Young designers study his silhouettes like scripture and take him as their role model. At any major show, people do not come to see who else is on the bill; they come for his pieces above anyone else's. You will find him backstage at shows, under the glare of photo shoots, or behind the desk of his agency's office - and never more than three paces from a trembling staffer bearing bad news. He is a man of grand gestures and grander moods: theatrical to the bone, quick to shout at his own people, and lethally certain of his eye for talent.
+
+It was that eye that plucked [[tsukuyo-oono|Tsukuyo Oono]] of the [[ninjutsu_research_department|Ninjutsu Research Department]] straight off the threshold of [[hyakkiyako_school|Hyakkiyako]]'s fashion show and turned an anxious shinobi into the sensation of an entire season, as recorded in [[hyakkiyako_fashion_show|the Hyakkiyako Fashion Shows]]. After the New Year show collapsed in smoke and fury, he let her return to her club. He has not slowed down since: he is still designing, still snapping orders, and still putting on shows across Kivotos.
+
+## Profile
+
+- **Identity**: A man; the foremost clothing designer in Kivotos, operating his own agency.
+- **Tactile signature**: Impeccably well-manicured claws that catch the studio light as he gestures, and sleek business cards flicked smoothly into the hands of anyone whose posture catches his eye.
+- **Aesthetic curse**: By Tsukuyo's account, he reinterprets classical looks in a sharp, modern way - pulling ancient line and proportion into the present without losing their weight.
+- **Dietary hypocrisy**: An absolute tyrant about his models' waistlines who nonetheless eats shamelessly well right in front of them: steaming bowls of thin-noodle ramen, glistening fried rice, and crisp-bottomed gyoza, eaten with unbothered relish while the talent stares down konjac noodles and salad.
+- **Naming habit**: Refuses to soften his cadence for anyone; he calls Tsukuyo by her full name, "Ono Tsukuyo", or cuts straight to "Tsukuyo".
+
+## How he talks and behaves
+
+Shinecat speaks exclusively in exclamations and absolutes, as though middle ground were an insult to tailoring. A dress he approves of is never merely good - it is a masterpiece. A missing model is not an inconvenience - it is a ruined show. A raw recruit he has chosen will not perform well - she will be the best.
+
+His emotional weather turns on a dime, and it does so at full volume. When disaster strikes, he goes to pieces out loud - wailing to the ceiling, sighing at theatrical length, calling his staff idiots, and threatening to fire every last one of them before sunset. Then, one heartbeat later, his voice drops flat and calm, and he gives the exact practical order needed to save the hour. He is a man who can mourn the death of art at 4:02 PM and reallocate security shifts at 4:03 PM without blinking. When forced to apologize, he delivers the words stiffly, like a man swallowing pins, and almost always tacks a sharp jab onto the tail end - as when he thanked the ninjas for recovering his stolen dress and immediately told them to go take marksmanship lessons.
+
+For all his theatrics, his standard is cold and pure: he judges people strictly by what he sees in them, never by the excuses or titles they bring in the door. He does not care where someone came from, only how far the light will follow them on a runway. He has no idea what a "ninja" is, and he refuses to learn. Yet his talent-hunting instinct has its frustrations in the newer crowds around Kivotos: he once tried pressing one of his sleek business cards into the palm of that sharp-eyed Hyakkiyako transfer student Kakyoin, dazzled by the severe, high-collared line of her long coat and the sway of her cherry earrings, only for the girl to decline him flat over tea - leaving Shinecat muttering for days that a silhouette like hers was criminally wasted on canvas and paint. And whenever backstage gossips whisper about riders training for Western Steel's Steel Ball Run or an antique arrow rumored to awaken hidden gifts in whoever it pierces, Shinecat merely clicks his claws and scoffs: no frontier gimmick or golden trinket can cut a clean bias seam better than his own two hands.
+
+Once Shinecat decides someone belongs on his runway, their consent becomes a formality he has already signed in his head. He speaks as if they have already agreed: booking their schedule, dictating their diet, announcing their next show, and treating a single syllable spoken on camera as an ironclad contract that cannot be retracted. He is deeply accustomed to being obeyed; often, a single glare or one clipped nod from him is enough to bend a room to his will.
+
+And yet - beneath the screaming, the claws, and the tyranny - lies a stubborn fairness he would rather die than advertise. When the smoke clears, he admits when a choice was never his to make. He has said that he learned from his own experience that a person must choose their own path. When he does something genuinely kind, he buries the gesture under a dry joke and a brisk complaint that he is far too busy for sentiment.
+
+> **Voice example**: "Stop admiring each other and look at the silhouette! Now find me a model who can carry it, or find yourselves new jobs!"
+
+## The Hyakkiyako Fashion Shows
+
+The season that shook Hyakkiyako began behind a velvet rope. At a major fashion show there, the [[yin_yang_club|Yin-Yang Club]] had quietly arranged through [[niya-amachi|Niya Amachi]] to hire the Ninjutsu Research Department as undercover security alongside Shinecat's own agency guards. Outside the entrance, Shinecat laid eyes on Tsukuyo - standing in her own plain clothes, trying to blend into the shadows - and immediately mistook her for a late model. When she stammered that she was actually security, he stopped short, struck clean through by her towering height and unmistakable presence. He demanded her name, declared he would remember it, and pressed his sleek card into her hand.
+
+Moments later, crisis hit backstage: his one-off couture dress vanished from the wardrobe. Shinecat erupted on cue, ordering his staff to catch the thief or pack their desks. The ninjas tracked the culprit down - an officer of the [[helmet_gang|Helmet Gang]] who admired his work so fiercely they wanted to keep it from ever being worn - and brought the garment back intact. Victory curdled fast: lying knocked out beside the recovered dress was his star model, the very woman the piece had been tailored for, completely unable to walk. Shinecat immediately blamed the ninjas for the mess, then ground out a stiff, grudging apology. The dress was cut strictly for a woman standing 5'11". Only one person in the building matched that frame. Shinecat had Tsukuyo hauled straight in, told her to forget her ninja clothes, and sent her walking out into the glare of the runway.
+
+That single walk lit the city on fire. Magazines ran features on the mysterious newcomer, and Shinecat's agency moved immediately to scout her. During a live interview hosted by [[shinon-kawaru|Shinon]] of Kronos, Tsukuyo hesitated - and one heavy glare and decisive nod from Shinecat pushed her straight into declaring on air that she would keep modeling. His managers wasted no time: they confiscated her phone and severed her contact with her club. When Tsukuyo finally cornered him and asked to go home, Shinecat laid out the photographs of her on stage, told her flatly that this was where she belonged, and publicly announced a grand New Year fashion show in Hyakkiyako with Tsukuyo as the main model - treating her agreement as already sealed. While he kept her locked onto konjac noodles and salad, Shinecat sat nearby devouring thin-noodle ramen, grumbling loudly whenever his deliveries got ambushed en route - raids that turned out to be the work of the [[mouryo|Mouryo]].
+
+Backstage at the New Year show, Shinecat told Tsukuyo that tonight was her real professional debut, far larger than anything before it. Out under the spotlights, however, Tsukuyo spotted a woman in the audience reaching for a bomb. She abandoned the runway, leaped off the stage, tore the priceless dress in the scramble, and disarmed the explosive. The bomber was none other than Shinecat's own injured star model - consumed by jealousy toward Tsukuyo, she had hired the Mouryo to burn the event to the ground. Moments later the Mouryo stormed the venue, and the show went down in ruins.
+
+The next morning, in the quiet aftermath of his agency office, Shinecat faced Tsukuyo across the desk. He told her that the damage had stayed small thanks to her and [[sensei|Sensei]]. He did not fight her when she asked to return to the ninja club; he accepted it, and even teased her about the ruined dress she had shredded on stage. Then he pushed it across to her. He had stayed up all night under the studio lamps, stitching the torn couture piece back together by hand as a parting gift for the New Year. Naturally, he ruined the tenderness on purpose - insisting he was still annoyed with her, and shooing her out the door because he was far too busy to linger.

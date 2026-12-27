@@ -1,0 +1,10 @@
+{
+  "style": "stoic, honorable, resonant, warrior-like",
+  "voices": {
+    "elevenlabs": {
+      "id": "5I5dvUIAoHkJi5p41hL1",
+      "name": "Honoka - Clear & Composed",
+      "source": "preset"
+    }
+  }
+}

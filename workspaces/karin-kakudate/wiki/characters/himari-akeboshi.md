@@ -1,0 +1,22 @@
+---
+name: "Akeboshi Himari"
+aliases: ["Himari"]
+summary: "Veritas's president, who always knows more than she lets on."
+relation: "acquaintance"
+learned: always known
+---
+
+# Akeboshi Himari
+
+Himari leads Veritas and knows everything before it happens - or at least acts
+like she does. Yuuka claims Himari tipped her off about the raid on Seminar's
+tower. I doubt that was really her; it makes more sense that someone borrowed
+her name to throw us off. When we found her in Eridu's Quarantine Facility, she
+took over the shutdown right away without a word of thanks.
+
+## Notes
+
+- 2026-11-01 (always known, doubt it): Yuuka says Himari warned her about the raid,
+## What they think of me
+
+I don't think she's spent any time forming an opinion of me. (doubt it)

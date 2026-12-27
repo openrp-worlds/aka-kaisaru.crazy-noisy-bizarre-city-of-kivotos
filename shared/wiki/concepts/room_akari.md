@@ -1,0 +1,15 @@
+---
+name: Akari's Room
+summary: A room with a huge rice cooker and a shelf of eating-contest trophies; locked, a freezer of mochi.
+parent: gehenna_dorm13_3f
+backdrop: student-room
+place_id: room_akari
+entry_minutes: 1
+map: { x: 1.9739, y: 2.7212 }
+---
+
+# Akari's Room
+
+[[akari-wanibuchi|Akari]]'s room: a drum-sized rice cooker, a shelf of
+championship belts and trophies, a framed udon certificate and boxes of dried
+kelp by the case. The little freezer is full of mochi.

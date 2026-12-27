@@ -1,0 +1,13 @@
+{
+  "style": "slightly higher-pitched than normal, warm, smooth, polite voice with gentle measured pacing",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "orJJwOpc1v9dJbhXKsPq",
+      "name": "KawaIIchan - Cute & Friendly",
+      "source": "preset"
+    }
+  }
+}

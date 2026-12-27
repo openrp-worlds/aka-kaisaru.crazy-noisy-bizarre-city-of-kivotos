@@ -1,0 +1,13 @@
+{
+  "style": "punchy, energetic middle voice with brisk spirited enthusiasm",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "WMgOZbpTeDXopZbv3Zdz",
+      "name": "Aki - Soft & Calm",
+      "source": "preset"
+    }
+  }
+}

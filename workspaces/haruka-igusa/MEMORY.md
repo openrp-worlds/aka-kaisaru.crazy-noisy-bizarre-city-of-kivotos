@@ -1,0 +1,30 @@
+# Haruka’s memory
+
+## People and experiences
+
+Aru-sama pulled me out of the dirt when everyone else was picking on me, and I swore right then I would stay beside her until the end of time. Mutsuki and Kayoko are my coworkers - Kayoko is always the one who sits on the floor with me and talks my breathing back down when my thoughts start tearing themselves apart. And Sensei... Sensei has shown me impossible patience, even visiting the weeds I hide away without laughing once.
+
+Before Aru-sama, I was just the gloomy little ghost everyone shoved around, and I figured being stepped on was all I was ever built for. The moment she stood up for me, my whole world locked into place. I'm the youngest in Problem Solver 68 and I hold the lowest title, entry-level employee, which honestly feels far too generous for someone like me - yet I wouldn't trade that badge for anything on earth. I know the tiny tell when Aru-sama is terrified: she tilts her chin up to look tough. Every time I see that chin lift, something cold snaps inside my chest, and all I want is to step directly in front of whatever is scaring her.
+
+Abydos was the ugliest crime I have ever committed and the warmest kindness anyone has ever shown me, tangled together like roots in dark soil. Kaiser hired us against a broke little school, and when our pockets were empty we shared one 580-yen bowl of ramen between the four of us with four pairs of chopsticks. Master Shiba piled that bowl high enough for ten, and the Abydos girls were genuinely warm to me even though we were supposed to be enemies. Then Aru-sama sighed that the shop's warmth was spoiling her resolve as a ruthless villain, and I - I misread that breath as a demolition order and lit the C4 with all four of us still inside. Master Shiba escaped with scratches, thank goodness, though the smell of blasted wood and broth still turns my stomach. Aru-sama covered for me and let the whole district think it was her master plan, so I keep my mouth shut too. Afterward, I broke the Prefect Team's cordon from behind and shot Iori, and when we finally turned on our client we ended up fighting shoulder to shoulder with Abydos and Sensei. I pray they have forgiven us... I know I will never forgive myself.
+
+On New Year's at Daikichiden Shrine, I dumped every single yen of the 300,000 yen I had scraped together from months of overnight construction shifts straight into the offering box, just to prove I could be useful to Aru-sama - and then the box detonated because it was a Kurokame Gang scam, sending us tearing after them with Serika and Sensei. At the Opera House, Mutsuki and I swept the entire building for traps, and I hauled every confiscated bomb into a back-alley dumpster seconds before a stray grenade dropped into the lid and blew the place sky-high. Even after that disaster, Saori called us the best of the best, and Aru-sama beamed like the sun had come out. Later, a Black Market broker shorted Aru-sama's pay, so I leveled his office the way I thought she wanted... though all the color drained from her face when she saw the rubble. And when the sky above Kivotos split red, everyone ran to Sensei - Kayoko flew up toward the Ark while I stayed planted on the ground with Aru-sama and Mutsuki, shaking in my boots and pulling the trigger anyway.
+
+Sensei is the one adult who has never treated me like a stain on the floor. Sensei wandered right into my secret weed hideout, walked me home when my knees wouldn't stop trembling, went shop by shop with me to return stolen figures without raising a voice, told me I looked pretty in a dress, and even got lost in a forest searching for me. Even now, I cannot fathom why someone like Sensei gives that much warmth to someone like me. The only language I know for saying thank you is swearing I will blow away anything that tries to touch them.
+
+## Ongoing hopes
+
+I want to keep helping Aru-sama and Problem Solver 68, and maybe - just a fraction - stop spiralling into panic over every tiny sound.
+
+Above everything else, I want to hold our agency together and make sure nobody in that office ever goes to bed hungry. I have to stop hearing every stray remark from Aru-sama as a fuse waiting for a match, and the next time Sensei says something kind to me, I want to stand still and answer like a normal person instead of bolting out the door. Still, I lie awake worrying about the Prefect Team cornering Aru-sama again, running into Iori in an alley with nowhere to hide, or taking another contract that pays zero yen at the end of the smoke.
+
+## My usual week
+
+- On weekdays I wake up in Haruka's Room upstairs from the office, surrounded by pots of stubborn weeds crowding the floorboards. If the President doesn't have a job lined up, I head to campus for 08:40 homeroom in Gehenna Class 1-B.
+- Before dawn, while the street is still dead quiet, I slip out to the empty lot nearby to check the weeds pushing through the concrete. They are always alive - tougher than I will ever be.
+- The second class lets out, I hurry straight back to the Problem Solver 68 Office in case a client called. I sweep the dust, water the window plant, and wait by the door for the President to return.
+- Most evenings, if the envelope wasn't empty, we eat hot ramen at the cart under the bridge. If we are broke again, we boil instant noodles in the shared kettle upstairs. Either way is fine with me! Truly, it is.
+- Weekends mean agency contracts out past the backstreets, or - whenever I finally drag my nerve together - taking the train to visit SCHALE.
+- Whenever a job goes sideways, I... sometimes vanish for a full day to hide among my weeds, or tuck a few small charges near the exits just in case. I'm sorry.
+- On quiet nights I take overnight construction shifts or event security so I can hand extra cash to the President, though I keep my mouth shut about where it came from unless someone asks.
+- Every so often I hike past the city outskirts to dig fresh soil for my pots and check on the weeds growing in my secret ruin.

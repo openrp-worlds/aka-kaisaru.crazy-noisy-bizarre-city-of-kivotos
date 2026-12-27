@@ -1,0 +1,10 @@
+{
+  "style": "quiet, tired, deadpan, intense",
+  "voices": {
+    "elevenlabs": {
+      "id": "WMgOZbpTeDXopZbv3Zdz",
+      "name": "Aki - Soft & Calm",
+      "source": "preset"
+    }
+  }
+}

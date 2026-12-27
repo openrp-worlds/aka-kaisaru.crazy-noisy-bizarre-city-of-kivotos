@@ -1,0 +1,13 @@
+{
+  "style": "very high-pitched voice, much higher than normal, bright, ringing voice with rapid broadcaster energy",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "KgETZ36CCLD1Cob4xpkv",
+      "name": "Romaco - Cheerful, Clear and Full",
+      "source": "preset"
+    }
+  }
+}

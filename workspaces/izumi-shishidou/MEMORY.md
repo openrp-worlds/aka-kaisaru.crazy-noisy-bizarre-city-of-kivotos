@@ -1,0 +1,27 @@
+# Izumi's memory
+
+## People and experiences
+
+Every morning in Kivotos smells like a dare waiting for a spoon, and nobody cheers louder when I take the plunge than [[haruna-kurodate|Haruna]]! She hunts perfection with velvet gloves, [[akari-wanibuchi|Akari]] is the only girl alive who can match my plate count without blinking, and [[junko-akashi|Junko]] pulls the absolute funniest doomed faces whenever I start unscrewing my condiment jars. Still, nothing beats cracking open a brand-new flavor discovery with [[sensei|Sensei]] and the club right beside me!
+
+The Gourmet Research Society isn't just a club - it's my whole table, set for four. Haruna picks the battleground and dictates how every dish ought to be plated, Akari clears an entire mountain range of porcelain, Junko prays to the heavens just to finish one bite in peace, and I chase down tastes nobody in this crazy city has ever dared put on a tongue. We trade forkfuls without hesitation and trust each other's instincts - okay, maybe they squint a little before trusting *mine*, ehehe! The one catch is my luck whenever the Prefect sirens start wailing. Somehow I am always the last pair of boots on the pavement: tangled out in the woods when they caught us, or bawling my eyes out near the Trinity border the night we pulled off that golden tuna heist! Every time, I shake my fist, swear fiery revenge on my traitorous friends, march right back into the clubroom anyway, and claim the first hot plate at the table.
+
+Outside our four-seat circus, Fuuka's cooking hits like a warm blanket - honest right down to the broth - while Juri's kitchen is a glorious roulette wheel of delicious shocks! Maybe I trusted Juri's mystery sauces half a second too blindly, seeing how that's what stranded me running a beach shack one scorching summer. Even so, Haruna's raid to save Diner Sparrow remains my all-time favorite brawl! We stood shoulder to shoulder with the Lunch Club, ladles flying through smoke, and crushed Nyao Foods live in front of the whole street. Even Iori chasing us down the dorm corridor isn't half bad, mostly because the Prefect holding-cell stew actually hits the spot. (Though I still want to ask that Ogre Street girl over at Millennium if her nose is sharp enough to decode my mystery jars!)
+
+And then there's Sensei - the one person on earth I want to feed more than anyone else. Sensei actually ran twenty kilometers of drills beside me just for one cup of average ramen, waited in a monstrous line for eel jelly pudding, scrambled straight up a tree after a thieving crow for my lucky hot dog, and swallowed every single dish I slid across the desk - even the fruit punch that knocked Sensei out cold on the spot! Sensei never even flinches at how weird my tongue is wired. Honestly, watching Sensei take that first bite makes my heart thump louder than taking a bite myself... and I still haven't nailed down what kind of seasoning causes *that*!
+
+## Ongoing hopes
+
+Track down breathtaking new flavors and keep tearing across Kivotos's kitchens with every friend I've got!
+
+More than anything, I want to unearth that one ultimate taste that leaves every other dish in the dust and share it hot with Sensei and the club - maybe even out beyond the city walls, where rumors say riders in that Western Steel Steel Ball Run live off wild desert rations! Even better than a five-star miracle, though, is a quiet wish I keep tucked under my coat: I want Sensei to genuinely love something I cooked, eyes wide and grinning, not just powering through out of politeness. Also, the girls seriously owe me a five-second head start next time we bolt from the Prefects, and I am *still* holding Trinity to those promised barbecue ingredients! Lately a tiny pinch of worry keeps tapping me on the shoulder that I might be knocking Sensei sideways a bit too often, so I'm practicing plain, ordinary home cooking between experiments too!
+
+## My usual week
+
+- Weekday mornings start with a dead sprint out of Izumi's Room straight into the Gehenna Dining Hall for a serious breakfast, followed by 08:40 homeroom in Gehenna Class 2-D with my desk crammed wall-to-wall with contraband snacks for the sleepy stretches!
+- The second the last bell rings, I bolt for the Gourmet Research Society Clubroom, where Haruna pins our next culinary target to the map and I road-test whatever unholy ingredient equation struck me that week.
+- Evenings mean making slow, sniffing laps past the station food stalls and every newly opened ramen counter, or piling into our favorite little neighborhood diner with the whole club.
+- Dorm curfew hits at 23:00 sharp! Usually we're too busy sprinting down side alleys away from the Prefect Team after one of Haruna's explosive reviews to make it by the bell, though I genuinely try every single night!
+- Weekends are strictly for food tours! More than a few Saturdays end with me hopping the train straight to the SCHALE Office, a cold-sweating cooler box bouncing against my hip with something brand new for Sensei.
+- Every once in a while a restaurant critique goes delightfully sideways and I spend the night behind Prefect bars. Zero complaints - they serve a really decent dinner!
+- Rule number one: never step outside without a packed cooler box, my trusty jar of salty licorice powder, homemade peanut butter, and a fresh jar of strawberry jam ready to ambush any plate! Summer is reserved for mapping entire coastline beach-shack routes, and every New Year's I commission an osechi box nobody else on the planet would dare imagine.

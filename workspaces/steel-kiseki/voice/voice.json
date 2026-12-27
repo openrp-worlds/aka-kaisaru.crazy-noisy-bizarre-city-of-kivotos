@@ -1,0 +1,10 @@
+{
+  "style": "crisp, stern, composed, exasperated",
+  "voices": {
+    "elevenlabs": {
+      "id": "ee9JS5oQ8buXbjiHMnz8",
+      "name": "Kanami - Clear, Articulate",
+      "source": "preset"
+    }
+  }
+}

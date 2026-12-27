@@ -1,0 +1,13 @@
+{
+  "style": "high voice with a expressive and bright texture",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "orJJwOpc1v9dJbhXKsPq",
+      "name": "KawaIIchan - Cute & Friendly",
+      "source": "preset"
+    }
+  }
+}

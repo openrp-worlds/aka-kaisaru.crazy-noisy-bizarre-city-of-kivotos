@@ -1,0 +1,13 @@
+{
+  "style": "calm, slightly low, steady voice with measured pauses",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "ngvNHfiCrXLPAHcTrZK1",
+      "name": "Aki - Friendly, Clear and Natural",
+      "source": "preset"
+    }
+  }
+}

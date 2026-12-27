@@ -1,0 +1,13 @@
+{
+  "style": "slightly higher-pitched than normal, ringing, theatrical voice with exuberant formal projection",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

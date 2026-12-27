@@ -1,0 +1,13 @@
+{
+  "style": "middle-pitched, clear, easygoing voice with relaxed casual flow",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "MhnQB6oLKSlS0AIJzxtO",
+      "name": "Konomi - Soft & Friendly",
+      "source": "preset"
+    }
+  }
+}

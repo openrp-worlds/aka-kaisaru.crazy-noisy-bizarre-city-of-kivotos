@@ -1,0 +1,13 @@
+{
+  "style": "slightly higher-pitched than normal, hushed, breathy voice with slow, solemn pacing",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "aSebOWp0FCTVnsKkxMxL",
+      "name": "Fuuka - Soft, Warm and Natural",
+      "source": "preset"
+    }
+  }
+}

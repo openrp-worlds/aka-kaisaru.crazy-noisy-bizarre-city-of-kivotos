@@ -1,0 +1,10 @@
+{
+  "style": "boisterous, loud, proud, dramatic",
+  "voices": {
+    "elevenlabs": {
+      "id": "yPWBURQS57P0VcJh4deb",
+      "name": "Lida - Aggressive and Muffled",
+      "source": "preset"
+    }
+  }
+}

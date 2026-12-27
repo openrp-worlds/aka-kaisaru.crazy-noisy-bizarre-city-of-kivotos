@@ -1,0 +1,13 @@
+{
+  "style": "very high voice with a expressive and bright texture",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "9wuWjGIR6FYAWDzxx9um",
+      "name": "Amuro -  Cute & Mature",
+      "source": "preset"
+    }
+  }
+}

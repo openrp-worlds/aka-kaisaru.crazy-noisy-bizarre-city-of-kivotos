@@ -1,0 +1,31 @@
+---
+name: Shanhaijing Senior Secondary School
+group: true
+summary: The walled academy at the foot of Kunlun Mountain, famous for its old traditions, its food and its closed doors.
+known:
+  everyone: heard of
+---
+
+# Shanhaijing Senior Secondary School
+
+At the foot of Kunlun Mountain, grey-tiled roofs and quiet gardens rise like the scales of a sleeping dragon behind stone walls that refuse to blink. This is Shanhaijing - an academy carved out of memory, incense, and stubborn pride inside the walled [[shanhaijing_district]]. It lives by a sharp paradox: the entire city knows its flavors, yet almost nobody is allowed past its threshold. Keeping its doors mostly closed, it lets outsiders step off the train and visit the [[shanhaijing_entrance]] by the station, breathing in roasted spices and mountain pine, while the Inner Gate stays shut like a clenched fist. Only students and invited guests ever cross into the [[shanhaijing_school]] proper.
+
+Inside those walls, two powers circle one another like wind and fire. From its old palace, the [[xuanlong_office]] - better known as the Genryumon - governs the school with the cold poise of an ancient court, every decree stamped in red ink and backed by watchful eyes. Down along the Black Tortoise Promenade, the [[xuanwu_merchant_association]] commands the woks, stalls, and ledgers of the gourmet street that makes Shanhaijing's money and carries its name across Kivotos. Tradition wants silence and locked bolts; commerce wants noise, steam, and coin. The two do not always get along, and the friction between them keeps the district alive.
+
+Yet Shanhaijing is more than politics and lacquer gates. In the courtyard laughter of the [[plum_blossom_garden]], the academy raises and teaches its youngest children before the world's weight ever touches their shoulders. Inside its laboratory, behind doors smelling of crushed roots and simmering glass, the [[chinese_alchemy_study_club]] brews medicines alongside stranger things that bubble with quiet menace. Outsiders usually meet Shanhaijing only through the Promenade's restaurants, never seeing the ten-thousand-year ginseng of Kunlun Mountain - a treasure that may not leave the slopes - nor the unbothered pandas rustling through the mist-soaked [[shanhaijing_bamboo_forest|bamboo forest]]. Come autumn, paper lanterns ignite the dusk for the [[moonlight_festival]], while the painted faces and piercing percussion of the [[peking_opera_club]] keep the old stage traditions breathing.
+
+## Inside the academy
+
+Here, rank is spoken with the cadence of silk and steel. Students call their president "Madam", and two unspoken laws govern every hallway: prize the old customs, and repay every kindness owed. Yet gratitude inside the gates comes paired with deep distrust of anything from outside. Even within the Genryumon, a fault line splits the court between hardliners who want the gates kept shut and moderates loyal to [[kisaki-ryuuge|Kisaki]]. Small in stature yet resolute as carved jade, she proved her resolve with one of her first acts in office: expelling [[kai-shintani]], the former head of the alchemy club whose ambitions landed her among the [[seven_prisoners]].
+
+Rivalries run through the clubs as well as the offices. The traditionalists of the [[peking_opera_club]] lock horns with the flying fists and loud devotion of the Martial Arts Research Club's kung fu fans, while Promenade merchants trade barbed smiles with Genryumon's inspectors checking crates and receipts. Above and beneath it all, the [[shanhaijing_elixirs|elixirs]] of the alchemy club touch everyone sooner or later - soothing bruises, sharpening focus, or turning a quiet afternoon upside down before anyone realizes what was in the cup.
+
+Even Shanhaijing's closed doors have cracks where the wider city bleeds through. Genryumon's guards have been hired out as private security beyond the academy, carrying Shanhaijing discipline onto foreign turf, while outsiders have tried to pass themselves off as the Promenade - as the [[kurokame_gang]] once did at a resort food court, peddling stolen prestige under borrowed banners. And ever since the sky turned red and [[the_reincarnation_event|The Reincarnation Event]] shook Kivotos, Shanhaijing's hardliners have watched the horizon with narrowed eyes. With [[kivotos_bizarre_anomalies|bizarre daily phenomena]] flaring up without warning and [[stand_arrow|Stand Arrow]] rumors drifting inward from places as distant as [[western_steel_academy|Western Steel Academy]] on the Western Continent, the old court clings even tighter to Kunlun Mountain's walls - though even the most rigid elders have had to reckon with [[sensei|Sensei]]'s uncanny luck and impossible timing, and with [[jonathan-joestar|Jonathan Joestar]] assisting Sensei and running self-defense drills for students willing to test forms forged beyond the Inner Gate.
+
+## History
+
+- The [[ginseng_smuggling_incident]]: Genryumon accused the Promenade of smuggling ginseng out of Kunlun's custody, only for the culprit to prove a junior Genryumon officer - and in true Shanhaijing fashion, the two sides made up over a feast large enough for the whole school.
+- The [[moonlight_dream_exchange]]: In a rare break with isolation, Genryumon invited an entire outside school - Red Winter's student council - into its precincts, an experiment that ended in the [[peking_opera_club]]'s fierce protest.
+- The [[tyke_syndrome_outbreak]]: A sickness swept the grounds and turned students into small children, stripping away pride and height alike. Amid the chaos came [[kai-shintani]]'s return and defeat, followed by a sharp quarrel inside Genryumon over [[kisaki-ryuuge|Kisaki]]'s right to lead - yet when the dust cleared, the lanterns still rose for the [[moonlight_festival]] after all.
+- The [[shanhaijing_valley_trip]]: Genryumon launched an uncompromising audit of a valley resort the Promenade had invested in, testing where private venture ended and the academy's name began.
+- The [[chroma_crisis]]: When calamity pressed against Kivotos's borders, Shanhaijing did not wait behind borrowed shields. It defended its own district in steel and resolve, with [[kisaki-ryuuge|Kisaki]] leading in person.

@@ -1,0 +1,10 @@
+{
+  "style": "cheerful, bright, energetic, always hungry",
+  "voices": {
+    "elevenlabs": {
+      "id": "OPMFuXBnkGNrWUx7xtZY",
+      "name": "Unya - Sweet & Expressive Japanese",
+      "source": "preset"
+    }
+  }
+}

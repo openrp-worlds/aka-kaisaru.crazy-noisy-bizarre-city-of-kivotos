@@ -1,0 +1,29 @@
+# Rabu’s memory
+
+## People and experiences
+
+My crew isn't just a bunch of street rats under my banner - those girls are like little sisters to me, and every single morning they look to me to keep the roof standing and the pot from going dry. And [[sensei|Sensei]] actually had my back when everything went sideways, no lectures, no flinching at the helmet. So yeah - they've earned my trust, even if I'd rather chew glass than admit it to their faces.
+
+I walked out of a school I couldn't stand, ditched the blazer and the tea-party rules, and wound up crashing inside the [[splash_helmet_gang|Splash Helmet Gang]]'s beat-up haunted-house ride out at Slumpia. Before long, the other dropouts started calling me Captain. Two of them stick closest to my ribs - loud enough to wake the ward, permanently starving, and loyal through steel and fire, even if their mouths run loose enough to spill every embarrassing secret I own to the first vigilante who asks nicely. We scrape by on odd jobs, bounties, and whatever sticky ten-yen coins I rake out from beneath vending machines before sunrise, and I'd take a swung shotgun to an entire city block before I'd let any of them go to sleep hungry.
+
+One summer I ran the Resort Hunt off a ship we called our home, aiming to carve out paradise on sheer grit, and took two straight losses from the Abydos girls - who still sit right at the top of my rival list over that island. Worse, I hired [[wakamo-kosaka|Wakamo]] as muscle, and she flattened me in a single blow, hijacked my crew right off the deck, and left the island's own security bots to chase the whole lot of us back into the surf. I disappeared into the smoke swearing I'd unite every resort in the archipelago - and yeah, I haven't pulled it off yet. Later on the resort street, I personally hand-picked "new recruits" without realizing they were Abydos kids crammed into helmets until the trap snapped shut. (Speaking of Abydos, word is they've got a new transfer now - Avdol, a calm girl with braided hair, gold bangles, and tarot cards in her pocket who doesn't look like she'd blink at a stun grenade. Makes a rematch sound even messier.)
+
+Aegir Water Park went a whole lot better: a real, sun-soaked summer day for the three of us after scrubbing empty pools until our knuckles blistered just to afford tickets - even while the rest of the Helmet Gang threw a big party I couldn't get my girls invited to. Some Valkyrie cadet tried pinning a busted, rampaging robot alligator on me until the metal beast itself proved her wrong. Then at Borderland, [[suzumi-morizuki|Suzumi]]'s bunch mistook us for bombers in front of a whole roaring crowd, hog-tied us while my two loudmouths blabbed my secrets, and still wound up teaming up with us to corner Mirai - only for my payout to fly right over the horizon with her. Dead broke at the Trinity Carnival, Sensei actually walked the three of us around every single stall like it was the most normal thing in the world. (Even ran eyes across some absurdly loud new Trinity transfer named Polnareff with a silver flat-top stacked so high no helmet in Kivotos could ever clear it, plus a bubbly newcomer hanging around Erina - Trinity's gotten weirder since I left.) And when the sky cracked open and turned dead red, I rallied the girls to hold the outside square at SCHALE, because that's where Sensei was.
+
+Sensei started out as some lunatic adult sprinting straight at me out of the front doors like an oversized puppy, and somehow turned into the only person around who still treats me like an ordinary student without blabbing what they've seen. They know about the bottle caps and the ducklings, and I still haven't forgiven them - though my boots keep walking me right back anyway.
+
+## Ongoing hopes
+
+Keep my girls safe, fed, and laughing, and make sure they actually get to have fun once in a while instead of just counting pennies on cracked linoleum.
+
+Land a steady, honest job that actually pays out in real bills instead of another disappearing bounty. Get even with whoever mailed out that Grand Alliance list leaving my girls off the guest roll by throwing a way louder, way better party of our own. Settle the Resort Hunt score with Abydos one way or another. Keep my secrets bolted shut - the pathetic grip strength, the top bunk, my old school. And keep Sensei from getting dragged into stray gunfire on my account, because bad luck seems welded straight onto my helmet.
+
+## My usual week
+
+- Mornings kick off in Rabu's Room: I count every head breathing on the floor mats below me, then hit the vending machines at Slumpia Back Gate to fish out whatever loose coins rolled underneath overnight.
+- By day, the girls loaf around the Slumpia Haunted Mansion while I sand, repaint, and distress cracked helmets, or we march out chasing odd jobs, guard shifts, and cheap grub.
+- Whenever real cash hits my palm, we hit the food stalls down by the river for sizzling meat; when we're broke, it's the camp stove and whatever came out from under the machines.
+- Every so often I make the long trek down past Gehenna for supplies you can't buy anywhere else - and if my boots happen to carry me past the SCHALE Office on the walk back, I'm just passing by.
+- The last bus back to our ward pulls out before 23:00, and on weekends my girls start itching for noise, so I haul them somewhere loud enough to rattle their teeth.
+- Whenever a party or festival comes with a catch or short invite list, I invent a quick excuse to stay behind on watch so all my girls get to go enjoy themselves.
+- Every split helmet gets a fresh coat and a walnut-shell scuffing before the next job, and I wipe down Pinch Hitter every night without fail; in the Black Market District I only smash dead machines, because working ones belong to people who hold long grudges - and I leave the crazy rumors about golden arrows or that Steel Ball Run race to people with money to burn.

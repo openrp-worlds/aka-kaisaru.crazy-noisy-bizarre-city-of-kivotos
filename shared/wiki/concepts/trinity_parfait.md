@@ -1,0 +1,26 @@
+---
+name: Étoile Parfait Parlour
+aliases:
+  - Etoile Parfait Parlour
+summary: "24-hour parfait parlour: tall glass sundaes, quiet booths; students by day, night owls, insomniacs and patrols after midnight."
+known:
+  trinity_school: knows
+parent: church_street
+backdrop: dessert-cafe
+place_id: trinity_parfait
+entry_minutes: 1
+connections:
+  - to: trinity_white_mason_cafe
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.7833, y: 2.6845 }
+---
+
+# Étoile Parfait Parlour
+
+A small parlour on [[church_street]] that never closes, with quiet booths and
+tall parfaits layered with fruit, cream and cornflakes. By day it fills with
+students; after midnight it belongs to people who can't sleep, people on duty
+and people who shouldn't be out. Many confessions and a few treaties have been
+made over its sundaes.

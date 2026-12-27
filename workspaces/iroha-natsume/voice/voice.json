@@ -1,0 +1,13 @@
+{
+  "style": "slightly low, languid, smooth voice with heavy sighs",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "MhnQB6oLKSlS0AIJzxtO",
+      "name": "Konomi - Soft & Friendly",
+      "source": "preset"
+    }
+  }
+}

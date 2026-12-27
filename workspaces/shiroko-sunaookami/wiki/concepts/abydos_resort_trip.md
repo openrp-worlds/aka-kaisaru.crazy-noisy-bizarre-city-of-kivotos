@@ -1,0 +1,21 @@
+---
+name: "The Abydos resort trip"
+summary: "A ruined island, survival fishing, and Sensei."
+learned: always known
+---
+
+# The Abydos resort trip
+
+I packed my swimsuit first. The helicopter crashed, the resort was a ruin,
+and I was happy: survival. I checked the helicopter and the wiring, found the
+floor plan, and wanted to catch our food. All the fishing gear got destroyed
+in a fight. Survival fishing. ...Survival fishing.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Rabu, her gangsters, and Wakamo never caught on that we weren't rival Resort Hunters.
+- 2026-11-01 (always known, sure): I offered to shoot the fish. Everyone told me no.
+- 2026-11-01 (always known, sure): Sensei and I snorkelled for hours for a
+- 2026-11-01 (always known, sure): I walked Sensei until they collapsed. I
+- 2026-11-01 (always known, sure): The barbecue night was the best. Later I went
+- 2026-11-01 (always known, sure): In the end the contract named the Task Force

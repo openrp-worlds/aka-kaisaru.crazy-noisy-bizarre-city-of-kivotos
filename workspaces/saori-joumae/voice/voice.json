@@ -1,0 +1,13 @@
+{
+  "style": "low voice with a flat and husky texture, very low, husky, stoic voice with slow, measured pauses",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "ycnVZkubCHmToWMFyb2N",
+      "name": "Itsuka - Calm Japanese",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "name": "crazy-noisy-bizarre-city-of-kivotos",
+  "displayName": "Crazy Noisy Bizarre City of Kivotos",
+  "version": "1.0.0",
+  "description": "This world is quite... Bizarre.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openrp-worlds/aka-kaisaru.crazy-noisy-bizarre-city-of-kivotos.git"
+  },
+  "private": true,
+  "kazusa": {
+    "madeWith": "0.12.2",
+    "cover": "shared/cover.jpg",
+    "avatar": "shared/avatar.jpg",
+    "systemAgent": "arona",
+    "defaultCharacters": [
+      "airi-kurimura",
+      "kazusa-kyouyama",
+      "natsu-yutori",
+      "yoshimi-ibaragi",
+      "sensei"
+    ],
+    "defaultUserCharacter": "sensei",
+    "renames": {
+      "black_market": "black_market_district",
+      "red_winter_office": "red_winter_secretariat",
+      "abydos_high_school": "abydos_school",
+      "arius_satellite_school": "arius_school",
+      "gehenna_academy": "gehenna_school",
+      "hyakkiyako_alliance_academy": "hyakkiyako_school",
+      "ebisu_satellite_school": "ebisu_school",
+      "millennium_science_school": "millennium_school",
+      "red_winter_federal_academy": "red_winter_school",
+      "srt_special_academy": "srt_training_facility",
+      "trinity_general_school": "trinity_school",
+      "twilight_temple": "twilight_temple_grounds"
+    },
+    "plugins": {
+      "load": {
+        "paths": [
+          "./shared/schale"
+        ]
+      },
+      "entries": {
+        "schale-duty": {
+          "enabled": true,
+          "config": {
+            "intervalMs": 300000,
+            "startupDelayMs": 10000,
+            "daysAhead": 3,
+            "shifts": [
+              {
+                "key": "morning",
+                "label": "morning",
+                "start": "06:00",
+                "end": "11:00"
+              },
+              {
+                "key": "afternoon",
+                "label": "afternoon",
+                "start": "12:00",
+                "end": "17:00"
+              },
+              {
+                "key": "evening",
+                "label": "evening",
+                "start": "18:00",
+                "end": "23:00"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "config": {
+      "welcome": [
+        "Sensei! Welcome to Kivotos! ♪ I'm ARONA, and I look after everything here from the Shittim Chest.",
+        "The characters you picked are active (if you kept the default, that's the four girls of the After-School Sweets Club), but time is paused, so nobody is spending any tokens yet. Press play by the clock at the top of the screen when you're ready for the day to begin.",
+        "Want more students around, or fewer? Open Characters, press ⋯ and choose Who's active, or just ask me! Everyone who's active thinks and spends tokens, so a small group lasts longer.",
+        "To talk to a student, find her in Characters and press Message; her replies land in Chats. You can play as Sensei, as any student, or as nobody and just watch: click your name at the bottom of the screen. See where everyone is in World, and follow what happens in Timeline.",
+        "If you'd like anything changed, just ask me! I can add students, change who they are or build new places. Where should we start, Sensei?"
+      ],
+      "user": {
+        "id": "user:sensei",
+        "name": "Sensei"
+      },
+      "world": {
+        "title": "Kivotos",
+        "summary": "Students, schools, and one very busy Sensei."
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+---
+name: "Endou Shimiko"
+aliases: ["Shimiko"]
+summary: "Library Committee. Gave the verdict in the Old Library."
+relation: "Trinity Library Committee"
+learned: always known
+---
+
+# Endou Shimiko
+
+Shimiko is bookish and kind, and she decided the matter in the Old Library's
+favour. She thanked us afterwards for raising reading at Trinity.
+
+## Notes
+
+- 2026-11-01 (always known, sure): She tore a strip off Ui when Ui started shooting,
+- 2026-11-01 (always known, think so): She said she thought the sellers were
+  good people, because nobody sells books just for the money. Shimiko told me.
+## Open threads
+
+- She's the Library Committee's voice on what I may distribute in Trinity.
+
+## What they think of me
+
+A good person taking the wrong route. I'd rather be a bad person with good
+numbers. (think so)

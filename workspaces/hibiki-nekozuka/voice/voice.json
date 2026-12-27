@@ -1,0 +1,13 @@
+{
+  "style": "slightly higher-pitched than normal, quiet, breathy, slow voice with soft trailing pauses",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "OPMFuXBnkGNrWUx7xtZY",
+      "name": "Unya - Sweet & Expressive Japanese",
+      "source": "preset"
+    }
+  }
+}

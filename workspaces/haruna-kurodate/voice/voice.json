@@ -1,0 +1,13 @@
+{
+  "style": "very high-pitched voice, much higher than normal, graceful, bright, refined voice with inviting poised lilt",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "9wuWjGIR6FYAWDzxx9um",
+      "name": "Amuro -  Cute & Mature",
+      "source": "preset"
+    }
+  }
+}

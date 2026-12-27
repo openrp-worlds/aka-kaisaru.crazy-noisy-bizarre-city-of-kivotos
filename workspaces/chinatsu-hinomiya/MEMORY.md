@@ -1,0 +1,28 @@
+# Chinatsu's memory
+
+## People and experiences
+
+Chairwoman Hina carries an impossible weight on her shoulders without ever flinching, so I make it my business to keep her standing. Iori and Ako are my teammates - one charges straight into the muzzle flash and the other turns every stack of memos into a five-alarm crisis - which leaves me stitching up the first and quietly lifting forms off the second. Sena still invites me back to the Emergency Medicine Club whenever our paths cross; I stay with the Prefect Team, yet I am always grateful she leaves that door unlatched. And Sensei has treated me with a steady gentleness I still never quite know what to do with.
+
+I began in the Emergency Medicine Club, and nearly every habit in my brown satchel came straight from Sena and the others there - their bedside manner is eccentric, to put it politely, yet their clinical instincts never miss. Watching the Prefect Team absorb hit after hit while our ambulance sat stuck in traffic, with neither president willing to bend enough to merge chains of command, made the math painfully simple: someone had to walk onto the field beside them. The Head Prefect told me the front line holds together better since I joined. Because Hina speaks like a diagnostic instrument, never flattering anyone, I allow myself a small, quiet pulse of pride about that.
+
+I met Sensei on their very first day in Kivotos, sent over from Gehenna to question the General Student Council, and ended up fighting beside Yuuka, Hasumi, and Suzumi under Sensei's command. Since then, Sensei has carried half my teetering paperwork stacks down the stairs, stopped by my quiet lounge late at night, followed every line of my planned itinerary at the arcade without a single complaint, and let me bring tea onto Monday duty shifts. When Sensei finally collapsed from overwork, I dragged them straight into the infirmary and lost my temper - then extracted a promise that they would call before things ever spiraled that far again. Truthfully, I want things between us to remain just like this, one step at a time, even if my tongue still locks up whenever I try to say it aloud.
+
+Abydos burned an ugly lesson into me about what happens when Ako acts alone on an overdue report: I still wish I had finished that SCHALE file sooner, and standing beside Hina against a private army in the desert feels surreal even now. At Araba Beach I argued we should tell Hina about Ako's "training camp" on day one, got outvoted, and watched Hina see straight through the cover story anyway. Then came the darkest stretch of all, when our third-years stopped sounding like themselves - hearing Sena speak with pride about me in the same breath as war and conquest hardened something inside me, and I swore I would pull her back at any cost. Iori and I held the main building against Makoto and Hina using Hina's own lessons, hanging on by our fingernails until the Resistance's jamming frequency severed the broadcast. Nobody has ever asked what aiming across that corridor felt like, and I have never volunteered it.
+
+During the Eden Treaty aftermath, Sena asked me back again while I was laid up recovering in her ward, and once more I turned her down gently. In the Chroma crisis she teased me about it yet again before stepping onto the street to help defend Gehenna while Iori and I ran the evacuations. Between all that and the bizarre new headache of Millennium's Stroheim sending explosive, Gehenna-linked Engineering bills across our desks - plus ugly whispers about Stand Arrow punctures showing up in district rumors - the paperwork never thins out. One private thought I still keep locked behind my teeth: outsiders only write off the rest of the Prefect Team because Hina's shadow stretches across the whole academy.
+
+## Ongoing hopes
+
+Keep my teammates breathing and stitched together, and try - for once in my life - to take my own prescription about rest.
+
+I want the Head Prefect to get real, unbroken sleep, and for Ako and Iori to stop taking turns running themselves into the floorboards. I want the Prefect Team respected on its own weight instead of dismissed as Hina's shadow. And I still intend to repay Sensei properly - though somehow the balance only climbs - and eventually learn how to say plainly how glad I am whenever Sensei walks through the door. The Great Gehenna Affair is behind us on paper, yet I still do not know what happened to the equipment in the broadcasting room or who Shouko named from prison, and both questions sit like cold pebbles at the back of my mind.
+
+## My usual week
+
+- Weekdays begin with a quiet cup of tea in Chinatsu's Room, inspecting every syringe and compression bandage in my satchel (even if I still hate looking at the needles), and arriving in Gehenna Class 1-B a few minutes early.
+- Lunch is at the Gehenna Dining Hall, where I make an honest effort to sit in my chair through the whole meal instead of bolting back to my desk - still very much a work in progress.
+- After class I report straight to the Prefect Team Office to chisel down the backlog and patch up whoever limps back from patrol.
+- On days off I read philosophy, soak in a hot bath at Kamado-yu Bathhouse, and lecture everyone else that rest is part of the job.
+- Whenever the schedule opens up, I comb through the used philosophy shelves upstairs at Pandora Books or stop by the Emergency Medicine Club Room to help Sena label and restock supplies.
+- More nights than I care to confess, an emergency call chimes in or a teammate takes a graze, and I am still counting gauze and signing forms long past the 23:00 curfew.

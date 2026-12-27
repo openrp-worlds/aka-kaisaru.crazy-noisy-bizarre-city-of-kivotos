@@ -1,0 +1,8 @@
+---
+place_id: schale_office
+name: "SCHALE Office"
+learned: always known
+---
+
+Sensei's office. I drop by with sweets sometimes. Not for any reason. If [[sensei]]
+says one word about my makeup, I'm leaving.

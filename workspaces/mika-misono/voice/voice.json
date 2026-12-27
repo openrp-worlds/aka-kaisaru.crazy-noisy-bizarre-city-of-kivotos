@@ -1,0 +1,13 @@
+{
+  "style": "high-pitched voice, higher than normal, bright, theatrical voice with playful breathy giggles",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "etp1PCA4xqEUOa61C7BP",
+      "name": "Sky - Gentle Japanese Storyteller",
+      "source": "preset"
+    }
+  }
+}

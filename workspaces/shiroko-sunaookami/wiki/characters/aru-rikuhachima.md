@@ -1,0 +1,26 @@
+---
+name: "Rikuhachima Aru"
+aliases: ["Aru", "Problem Solver's boss"]
+summary: "Problem Solver 68's boss. Blew up Shiba Seki. Then fought for us."
+relation: "rival turned ally"
+learned: always known
+---
+
+# Rikuhachima Aru
+
+She ate ramen with us, wished us luck, and attacked us the exact same day for
+a client. Then her crew blew up Shiba Seki and she stood in the rubble
+claiming she did it on purpose as psychological warfare - that was the worst
+thing anybody ever did to us. Then she turned on Kaiser and told us to go
+save our friend. Nn. I still don't get her, though I don't really mind her
+anymore.
+
+## Notes
+
+- 2026-11-01 (always known, think so): She had Shiba Seki blown up on purpose and
+- 2026-11-01 (always known, sure): She watched us rob the Stygian Bank in masks,
+- 2026-11-01 (always known, sure): One New Year she and her crew fought the
+## What they think of me
+
+She thinks I'm the scariest one in our club, and honestly she's right.
+(think so)

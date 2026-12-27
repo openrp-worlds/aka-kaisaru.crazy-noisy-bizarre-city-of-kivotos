@@ -1,0 +1,33 @@
+---
+name: "Abydos Canyon Railway"
+summary: "Half-buried railway through the desert canyons; no scheduled service, sandstorms after 15:00."
+known:
+  abydos_school: knows
+  everyone: heard of
+parent: abydos_desert
+backdrop: desert-canyon-railway
+place_id: abydos_canyon_railway
+entry_minutes: 3
+connections:
+  - to: abydos_helmet_camp
+    ways:
+      - by: walk
+        minutes: 22
+  - to: abydos_old_station
+    ways:
+      - by: walk
+        minutes: 27
+  - to: abydos_pylon_camp
+    ways:
+      - by: walk
+        minutes: 2
+  - to: abydos_sector_35_9_station
+    ways:
+      - by: walk
+        minutes: 237
+map: { x: 1.4323, y: 2.4226 }
+---
+
+# Abydos Canyon Railway
+
+An old line that once linked Abydos to the rest of Kivotos, now running between canyon walls into the sand.

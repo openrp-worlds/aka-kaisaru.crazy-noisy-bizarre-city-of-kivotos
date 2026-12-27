@@ -1,0 +1,10 @@
+{
+  "style": "energetic, expressive, sharp, street-smart",
+  "voices": {
+    "elevenlabs": {
+      "id": "4CrZuIW9am7gYAxgo2Af",
+      "name": "Shelley - Clear, Confident and British",
+      "source": "preset"
+    }
+  }
+}

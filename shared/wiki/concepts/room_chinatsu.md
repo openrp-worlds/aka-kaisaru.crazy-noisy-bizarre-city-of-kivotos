@@ -1,0 +1,15 @@
+---
+name: Chinatsu's Room
+summary: "A neat room smelling of herbal tea: philosophy books, a first-aid cabinet, a red throw; locked at night, door open to anyone hurt."
+parent: gehenna_dorm13_2f
+backdrop: student-room
+place_id: room_chinatsu
+entry_minutes: 1
+map: { x: 2.0049, y: 2.7616 }
+---
+
+# Chinatsu's Room
+
+[[chinatsu-hinomiya|Chinatsu]]'s room: philosophy paperbacks bristling with
+sticky tabs, tins of medicinal tea lined up by blend, a well-stocked first-aid
+cabinet and a red blanket over the chair. An animal calendar hangs by the door.

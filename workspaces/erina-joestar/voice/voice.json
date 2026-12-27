@@ -1,0 +1,10 @@
+{
+  "style": "gentle, composed, polite, quietly firm",
+  "voices": {
+    "elevenlabs": {
+      "id": "aSebOWp0FCTVnsKkxMxL",
+      "name": "Fuuka - Soft, Warm and Natural",
+      "source": "preset"
+    }
+  }
+}

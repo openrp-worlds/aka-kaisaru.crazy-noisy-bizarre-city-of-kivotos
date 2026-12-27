@@ -1,0 +1,18 @@
+---
+name: "Yakumo's contract"
+summary: "I owe the Publishing Department a mystery manuscript, with my tablet and pen on the line."
+learned: always known
+---
+
+I signed away a future manuscript to that crook Yakumo - no date, no topic,
+due whenever she decides to snap her fingers, and if I miss it she gets my
+tablet and my pen! I only put my name on it to find out where Luna's fans meet
+for Momiji. Look, I've never missed a deadline I actually meant to hit and I'm
+sure as heck not starting now, even if I have zero clue what crazy request
+she's going to spring on me. After the convention she swore she'd be back with
+an offer I can't refuse.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Sensei tried offering an interview in my place,
+- 2026-11-01 (always known, sure): Momiji knows about it now, and she was way madder

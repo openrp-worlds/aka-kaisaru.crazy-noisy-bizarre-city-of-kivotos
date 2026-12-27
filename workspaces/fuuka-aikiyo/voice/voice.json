@@ -1,0 +1,13 @@
+{
+  "style": "high-pitched voice, higher than normal, warm, gentle, polite voice with bright earnest tone",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

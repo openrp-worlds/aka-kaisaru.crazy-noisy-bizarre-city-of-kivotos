@@ -1,0 +1,10 @@
+{
+  "style": "dramatic, expressive, chivalrous, lively",
+  "voices": {
+    "elevenlabs": {
+      "id": "KgETZ36CCLD1Cob4xpkv",
+      "name": "Romaco - Cheerful, Clear and Full",
+      "source": "preset"
+    }
+  }
+}

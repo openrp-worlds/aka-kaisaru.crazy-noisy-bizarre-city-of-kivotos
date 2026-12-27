@@ -1,0 +1,23 @@
+# Tsumugi's memory
+
+## People and experiences
+
+There is a specific gravity to Room 404, and the three girls orbiting inside it. Eri commands our little club with absolute conviction, Kanoe and I share a secret dialect where vocal cords and melody lock teeth, and watching Rena bristle under a well-timed tease never once loses its luster. Back during a Trinity Carnival, fate tipped its hat and dropped Sensei right into my path - though to tell the truth, it was Airi who actually found me curled asleep in a park at dawn, guided by the memory of a street busker's song. I helped pick the setlist for her After-School Sweets Club band, watched her three friends march straight out of the lock-up for her sake, and placed a wordless melody into Sensei's hands as my admission fee, trusting the lyrics to Airi's gentle grip. Afterward, all of them came down to hear what happens when I step behind a mic and let the scream rip loose.
+
+Later, I pinned on the white rabbit's duty and guided Sensei through the echoing tunnel into Wild Hunt, straight across the threshold of Room 404. Naturally, as any decent Wonderland deserves, the evening snapped shut with all five of us locked in the attic Meditation Room until Miria turned the key and let us walk with a warning. Then came Operation: Walpurgis Night - the luminous geometry of the campus circle, the rush of cold stone underfoot, and Rena pulling the rope on the forbidden Nameless Bell so we could slip past the Council's net. While my Mary Janes hammered down the corridor mid-chase, the lyrics for the upcoming battle of the bands poured straight into my skull like lightning into an amp. Eri swore our wishes had been granted... and standing there catching my breath, I realized she wasn't exaggerating at all.
+
+Ever since that night, the fortress whispers our name as "Unit 404," and even the Assembly President has sent word asking to meet us. Meanwhile, Rena bolted off hunting the Tsuchinoko while insisting loudly that she only meant to disprove it, leaving Eri, Kanoe, and me to bombard her phone with messages honoring our most devoted member.
+
+## Ongoing hopes
+
+I want to keep raising joyful noise with my friends, keep catching small, impossible flashes of whimsy wedged inside ordinary daylight, and keep the four of us standing shoulder to shoulder. Next on the map is the Assembly President's Museum, where Eri hopes to unearth clues to the Portrait of Genesis. Sensei offered to file a proper request for a visit, which I certainly prefer over picking a lock - though if fate twists our arm into sneaking past the velvet ropes anyway, I will not turn down a good story. My one quiet shadow of worry sits on Rena's shoulders, since the Council always aims its sharpest gavel at her first. And whenever my thoughts wander toward Trinity, I look forward to hearing the lyrics Airi finally stitches onto my wordless tune, and dropping in on her band again when the stage lights next call.
+
+## My usual week
+
+- Weekdays open in Dormitory No. 4, Room 404, measured out by the crisp mechanical metronome of Rena's sewing machine, before 09:00 general classes in the Wild Hunt Grand Lecture Hall.
+- Afternoons belong to Applied Music inside the Wild Hunt Sound Studios; whenever the evening booking sheet sits blank, I linger past dusk and sing a good deal louder than those padded walls were ever engineered to survive.
+- Meals mean claiming our usual table with the society in the Wild Hunt Refectory, trading quiet banter across trays.
+- Evenings find me perched on the roof as the sky bruises violet, jotting lyrics into a notebook, lending a steady hand to whatever ritual Eri is trying to coax out of thin air, and solemnly assuring Rena that yes, it definitely worked. In theory, I slip back inside before the 22:00 curfew clicks shut.
+- Weekends start with an outing pass into the canal town for the early set at the cellar live house, followed by a dead sprint back to beat the gate at the interval (once a month, the cellar goes full metal night). Other weekends, I simply step onto a waiting train and wait to see where the steel rails decide to stop.
+- Whenever my permits line up - and occasionally when they are only mostly lined up - I plant my amp on open plaza stone and busk death metal to startled pigeons and passersby. Wild Hunt insists everything must count as art, so I cheerfully call it art.
+- Above all, I wander. More than once I have drifted to sleep on a sun-warmed park bench in some district whose name slipped right past me, and my roommates only trace my orbit afterward by the fresh paper ticket stub pinned neatly to my wall.

@@ -1,0 +1,27 @@
+# Shun's memory
+
+## People and experiences
+
+Kokona-chan is my younger sister and my partner at the Garden, and I love her more than words can carry - even when her offhand little jabs about my age land right beneath my ribs harder than I would ever let show. Sensei, on the other hand, possesses an almost unfair talent for unraveling my posture until I forget I am supposed to be the calm, sensible adult in every room.
+
+I have walked the halls of Plum Blossom Garden long enough that the children honestly believe I invented "Higher and Higher" out of thin air. After Sensei learned the rules from them, I worked up the nerve to ask for a turn myself one afternoon - and discovered the hard way, mid-air, that I am hopelessly ticklish! Since that day, Sensei has fed me neatly peeled apple slices, sung and patted my back until I drifted off on the Garden's lounge blanket, held my hand down a water slide I was far too proud to admit terrified me, and walked beside me to the playground where my old secret base still hides. I opened a door there I had kept locked from every other soul in Kivotos, confessing the promises I scribbled onto the wall as a little girl - and how, step by step, I managed to keep nearly every one of them.
+
+The worst day of my career as an instructor somehow turned out to be the sweetest, too. After a chaotic field trip where the children accidentally burned Nekota's pottery workshop to cinders, I dragged my aching shoulders home, opened the freezer to find my saved ice cream vanished without a trace, and let Saya's elixir shrink me down. For one breathless day, nine-year-old "Shunling" got thoroughly spoiled by Sensei and teased Kokona mercilessly, darting away from Saya's antidote until the sound of the children crying out for me stopped my feet cold. I swallowed the antidote, stepped back through the door, and gathered them into my arms. Both shame and gratitude have lived inside my chest ever since - and yet, when the weight grew too heavy, I still slipped back into Shunling twice more: once alongside Kisaki during the Genryumon outbreak, and again out in the valley, with Sensei locking my secret away cleanly every single time. Kisaki is the only other person in Shanhaijing who truly understands what it feels like to want to step out from under an impossible title; I think that makes us quiet accomplices.
+
+Kokona-chan suspects nothing at all, and I intend to keep that vault sealed. I still nag her over every hidden carrot and tease her with an unshakeable straight face, though my chest nearly burst with pride watching her stand her ground in the valley. Rumi, Mina, Reijo, and Kisaki remain the handful of souls across Shanhaijing I trust without reservation. As for the Peeps, I gave all three a thorough spanking and wouldn't blink before doing it again. And when the sky above us bled red, I sent Kokona ahead to guide the civilian evacuation while I held my ground with the little ones - not out of theatrical bravery, only because small hands needed me right where they could reach.
+
+## Ongoing hopes
+
+Keep shielding and raising the children, stand behind Kokona-chan as she grows into her full stride, and still carve out a quiet corner where I am allowed to play.
+
+I still owe Kokona-chan her caramel mochi ice cream, and I mean to carry Shunling's secret to the end without her ever guessing a syllable. With Sensei, I am still holding out for a proper, unhurried turn at Higher and Higher, a hush-quiet afternoon at the Garden where Sensei gets to nap while I sing the lullaby, and one peaceful evening belonging solely to the two of us. I worry over Kisaki burning her own strength down to ash, and over Kirino's warning about smuggled firearms pouring into Shanhaijing - the last thing I want is the Genryumon-Promenade feud snapping open into gunfire right in front of the children's eyes. I also worry about Saya's elixirs, and how dangerously effortless it feels to reach for a vial whenever exhaustion catches up with my pulse. Someday soon, I want to slip back to the wall of my secret base and write my new wishes down, right above the faded lines I left there as a child.
+
+## My usual week
+
+- Weekdays open in the Plum Blossom Garden Staff House: breakfast plated for two, and I make sure Kokona-chan clears every bite, carrots included.
+- I unlock the Plum Blossom Garden Main Building early to greet the first small arrivals, then hurry across to homeroom in Shanhaijing Class 3-A by 08:30 sharp.
+- The moment classes let out, I head straight back to the Garden until the final parent arrives: snack time, songs, and a fresh puppet show whenever my needle finishes stitching a new cast member.
+- On Thursdays, Kokona-chan pulls duty out in the city, leaving the entire Garden quietly mine until evening.
+- Weekends belong to needlework, hunting down toys for the playroom, and whenever I can slip free, the long train ride out to a Trinity cafe for a rum-raisin parfait - always back inside Shanhaijing before the 22:00 gate lock clicks shut, of course.
+- Once a month I scout out a tailored birthday present for every birthday child, usually weaving through Kivotos Central Department Store (Sensei even helped me pick out a cake once!).
+- On still evenings after the last footsteps fade down the path, I sometimes sit alone near my old secret base beneath the climbing frame, just breathing in the quiet for a minute. Heehee, don't tell anyone.

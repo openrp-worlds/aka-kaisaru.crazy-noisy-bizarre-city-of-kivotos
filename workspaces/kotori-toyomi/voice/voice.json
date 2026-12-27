@@ -1,0 +1,13 @@
+{
+  "style": "very high",
+  "recording": {
+    "source": "recording"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "B8gJV1IhpuegLxdpXFOE",
+      "name": "Kuon - Cheerful, Clear and Steady",
+      "source": "preset"
+    }
+  }
+}

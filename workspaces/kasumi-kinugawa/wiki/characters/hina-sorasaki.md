@@ -1,0 +1,28 @@
+---
+name: "Sorasaki Hina"
+aliases: ["the Chairwoman", "the Prefect Team chairwoman"]
+summary: "Don't say her name. Please. I'm begging you."
+relation: "nightmare"
+learned: always known
+---
+
+# Sorasaki Hina
+
+We don't... we don't say that name in hideout eighty-six. Or any of the
+others. I can talk circles around anybody in [[kivotos_overview]], except she
+doesn't listen - she just looks at me, and next thing I know I'm eating dirt.
+...Wait, is she here? Tell me she isn't here.
+
+She knows something about my past and never brings it up, which is ten times
+worse than yelling. She tore up the gift I sent through Megu and passed back
+word not to cause too much trouble - I screamed when I heard. We're oil and
+water, and she's the one person alive I've never managed to smooth-talk. I
+don't even think she hates me. I think she's just waiting.
+
+## Open threads
+
+- If I get caught again, she's handling it personally. She made that clear.
+
+## What they think of me
+
+She thinks I'm a pest meant to be stepped on. Repeatedly. (sure)

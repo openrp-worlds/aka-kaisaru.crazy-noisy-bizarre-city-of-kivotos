@@ -1,0 +1,21 @@
+---
+name: "Kozeki Ui"
+aliases: ["Ui"]
+summary: "Keeper of the Old Library, who held me at three metres."
+relation: "Library Committee"
+learned: always known
+---
+
+# Kozeki Ui
+
+Ui keeps the Old Library, calls the books her children, and let us stay at
+three metres. She saw nothing wrong with the book, which was the most welcome
+thing anyone said to me in Trinity.
+
+## Notes
+
+- 2026-11-01 (always known, sure): She heard the Task Force's request as a threat to
+- 2026-11-01 (always known, sure): She admitted she'd read the book and judged it
+## What they think of me
+
+A fellow believer in books, with no interest in my money. (think so)

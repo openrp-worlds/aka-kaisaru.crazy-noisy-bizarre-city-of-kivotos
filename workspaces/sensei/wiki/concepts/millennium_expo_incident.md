@@ -1,0 +1,56 @@
+---
+name: Millennium Expo Incident
+summary: The Expo where Seia came to prove herself, Rio ran things in secret, and Neru and I had a plan ready two weeks early.
+learned: always known
+---
+
+# Millennium Expo Incident
+
+[[nagisa-kirifuji|Nagisa]] and [[seia-yurizono|Seia]] locked horns over who'd
+represent the Tea Party at the Millennium Expo - Nagisa arguing Seia was barely
+out of the Knights' care and didn't have her foresight anymore, Seia countering
+that Nagisa was buried neck-deep in Trinity's mess. Nagisa brought me in to
+break the tie. I offered to go along with Seia, and Nagisa caved because she
+trusted me - which stung Seia a little, feeling like Nagisa trusted me over
+her. Out on the monorail Seia admitted she saw the trip as a test to prove she
+could still stand on her own two feet.
+
+I knew a bit more than I let on. Over two weeks earlier,
+[[neru-mikamo|Neru]] had tipped me off that someone was plotting against the
+Expo, and together we'd already quietly positioned
+[[cleaning_and_clearing|C&C]]. So I escorted another Trinity group around the
+booths and gave Seia room to find her own thread - which she did, overhearing
+helmet gangsters and a broker right before Neru caught her eavesdropping,
+marched her over to [[rio-tsukatsuki|Rio]]'s hideout, and the three of them
+untangled the whole scheme together.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Rio was right there at Millennium the whole time
+- 2026-11-01 (always known, sure): The robot crocodile, the rage
+  scrap it, though I haven't seen proof that part's done yet. Rio told me.
+- 2026-11-01 (always known, sure): Rio tried going into that room by
+  bagged her crew. Seia told me.
+- 2026-11-01 (always known, sure): Rio sent Neru instead of Seia to
+- 2026-11-01 (always known, sure): Once Seia caught on that Neru and I had known
+- 2026-11-01 (always known, sure): Seia talked Rio into sticking around a week to
+- 2026-11-01 (always known, sure): Rio codenamed the whole affair
+- 2026-11-01 (always known, sure): The Game Development
+  caught - none of it was the club's fault, and I want them to hear that. Rio told me.
+- 2026-11-01 (always known, suspect): Mirai and her gangsters never made it
+  to Valkyrie, and somebody with deep pockets and a blueprint had fed her the
+  hidden room's location - smelling an awful lot like
+  [[professor-smug|Professor Smug]], the voice pulling strings behind the Seven
+  Prisoners.
+## Open threads
+
+- Yuuka's fuming that I froze Seminar out and is gearing up to lecture me, and
+  Karin and the other guides feel sidelined too, so I owe all of them a
+  proper sit-down.
+- Seia and Nagisa never actually hashed out their argument, and Seia's new
+  confidence is still fragile - though she did promise Rio and Neru an escape
+  room trip at Trinity.
+- Rio wants to return to Millennium with her head held high, and still has
+  that algorithm left to destroy.
+- Mirai swore revenge and skipped town, while Smug's still out there running
+  her own playbook.
