@@ -1,7 +1,7 @@
 {
   "name": "crazy-noisy-bizarre-city-of-kivotos",
   "displayName": "Crazy Noisy Bizarre City of Kivotos",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "This world is quite... Bizarre.",
   "repository": {
     "type": "git",
@@ -35,43 +35,6 @@
       "trinity_general_school": "trinity_school",
       "twilight_temple": "twilight_temple_grounds"
     },
-    "plugins": {
-      "load": {
-        "paths": [
-          "./shared/schale"
-        ]
-      },
-      "entries": {
-        "schale-duty": {
-          "enabled": true,
-          "config": {
-            "intervalMs": 300000,
-            "startupDelayMs": 10000,
-            "daysAhead": 3,
-            "shifts": [
-              {
-                "key": "morning",
-                "label": "morning",
-                "start": "06:00",
-                "end": "11:00"
-              },
-              {
-                "key": "afternoon",
-                "label": "afternoon",
-                "start": "12:00",
-                "end": "17:00"
-              },
-              {
-                "key": "evening",
-                "label": "evening",
-                "start": "18:00",
-                "end": "23:00"
-              }
-            ]
-          }
-        }
-      }
-    },
     "config": {
       "welcome": [
         "Sensei! Welcome to Kivotos! ♪ I'm ARONA, and I look after everything here from the Shittim Chest.",
@@ -85,8 +48,8 @@
         "name": "Sensei"
       },
       "world": {
-        "title": "Kivotos",
-        "summary": "Students, schools, and one very busy Sensei."
+        "title": "Crazy Noisy Bizarre City of Kivotos",
+        "summary": "Students, schools, Stands, and one very busy Sensei."
       }
     }
   }
