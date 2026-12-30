@@ -30,9 +30,11 @@ and Kivotos's rarest relics, while testing strong Hamon users like
   Stone Mask and the Red Stone of Aja
 - **Halo:** A sharp, silver-violet double-crescent halo with twin luminous
   blade-fins
-- **Looks:** Long, cascading dark-violet hair beneath a dark turban-wrap,
-  piercing crimson eyes, wearing a sleek plum-and-black long coat over fitted
-  tactical gear and high boots, with concealed wrist-mounted Light Blades
+- **Looks:** Long, cascading dark-violet hair in a high ponytail, striking
+  heterochromatic red-and-amber eyes, **low feathered dark-purple wings**
+  folded behind her waist, wearing a sleek black-and-violet blazer over a
+  crisp white dress shirt, red necktie, black miniskirt, and half-gloves, with
+  concealed wrist-mounted Light Blades
 - **Abilities:** Light Mode (glinting, high-frequency arm-blades scaled to
   Kivotos student limits). Cannot see Stands.
 - **Weapon:** A precision **Steyr AUG A3** bullpup rifle paired with her

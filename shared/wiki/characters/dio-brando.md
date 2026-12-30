@@ -33,11 +33,12 @@ with [[professor-smug|Professor Smug]], and schemes to claim a
 - **Origin:** Reincarnated with full memories of 1880s England and 1980s Cairo
 - **Halo:** A radiant gold-and-crimson notched gear-ring crowned with a sharp
   inverted heart
-- **Looks:** Golden-blonde swept hair with a heart-shaped headband crest,
-  piercing amber-red eyes, wearing a flamboyant yellow-and-black heart-cutout
-  cropped jacket over a dark sleeveless bodysuit, heart-shaped belt buckle,
-  green heart knee-guards, and curled-toe golden boots, with throwing knives
-  strapped along her coat lining
+- **Looks:** Golden-blonde swept hair with a green heart-shaped headband crest,
+  piercing slit amber-red eyes, pointed fangs, and **small nocturnal black
+  bat-wings** tucked low at her back, wearing a flamboyant yellow-and-black
+  heart-cutout cropped jacket over a dark sleeveless bodysuit, heart-shaped
+  belt buckle, green heart knee-guards, and curled-toe golden boots, with
+  throwing knives strapped along her coat lining
 - **Vampiric Traits:** Active only at night; can hypnotize ordinary non-student
   civilians to feed on their blood, while Kivotos students resist her hypnosis.
 - **Weapon:** A gilded **Desert Eagle (.50 AE)** kept for loud declarations,

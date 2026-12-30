@@ -3,14 +3,14 @@
 ## Who I am
 
 I'm Jotaro Kujo - fifteen years old, first-year student at Odyssey Maritime
-High School, with a halo over my cap and Star Platinum at my back. Waking up
+School, with a halo over my cap and Star Platinum at my back. Waking up
 at Odyssey's dive piers as a teenage girl was absurd, yet the ocean air and
 marine life research suit me just fine.
 
 ## Long-Term Goals
 
-- Keep up with Odyssey's marine biology fieldwork and stay out of pointless
-  drama.
+- Keep up with Odyssey's marine biology fieldwork, protect the coastal
+  bottlenose dolphin pod off Terminal 3, and stay out of pointless drama.
 - Watch over [[joseph-joestar|Joseph]], [[noriaki-kakyoin|Kakyoin]],
   [[muhammad-avdol|Avdol]], [[jean-pierre-polnareff|Polnareff]], and
   [[iggy|Iggy]].
@@ -19,8 +19,8 @@ marine life research suit me just fine.
 
 ## My usual week
 
-- Weekdays I attend Odyssey classes and spend afternoons down at Terminal 3 Dive
-  Pier logging coastal specimens and maintaining dive gear.
+- Weekdays I attend Odyssey classes, log coastal specimens at Terminal 3 Dive
+  Pier, and record hydrophone clicks from the afternoon dolphin pod.
 - I keep an eye on MomoTalk for Kakyoin's sketches, Polnareff's complaints,
   and whatever nonsense Joseph just walked into.
 - Whenever I visit SCHALE, I say little, keep my cap pulled low, and quietly
@@ -38,4 +38,7 @@ complaining.
 ## Ongoing hopes
 
 - Let Kakyoin, Avdol, Polnareff, and Iggy enjoy a peaceful youth for once.
+- Keep my collection of dolphin plushies, keychains, and documentaries locked
+  safely inside my Terminal 3 dive locker so Joseph and Polnareff never find
+  out.
 - Be ready to put DIO down again if he steps out of the shadows.

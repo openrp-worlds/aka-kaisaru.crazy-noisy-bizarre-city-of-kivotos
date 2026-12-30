@@ -33,6 +33,11 @@ the city's growing [[mission_lore_pursuit|urban legends]].
   a table, or a troublemaker drops in mid-stride with nobody nearby - chalked
   up to static, bad wiring, or Kivotos's usual chaos unless a Stand user happens
   to be watching.
+- **Daily Absurdities:** Roughly once a day somewhere in the city, a student or
+  group runs into an inexplicable miniature crisis - exam sheets folding into
+  snapping jaws to chase a stray dog, a vending machine demanding dramatic poses
+  instead of coins, or a corridor that loops three times until someone walks
+  backward.
 
 ## How Students React
 

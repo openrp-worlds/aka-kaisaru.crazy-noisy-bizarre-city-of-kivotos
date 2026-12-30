@@ -1,7 +1,7 @@
 {
   "name": "crazy-noisy-bizarre-city-of-kivotos",
   "displayName": "Crazy Noisy Bizarre City of Kivotos",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "This world is quite... Bizarre.",
   "repository": {
     "type": "git",
@@ -9,7 +9,7 @@
   },
   "private": true,
   "kazusa": {
-    "madeWith": "0.12.2",
+    "madeWith": "0.12.3",
     "cover": "shared/cover.jpg",
     "avatar": "shared/avatar.jpg",
     "systemAgent": "arona",
